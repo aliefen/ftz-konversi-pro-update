@@ -1,0 +1,13 @@
+{
+  "app": "FTZ KONVERSI PRO",
+  "version": "1.2.0",
+  "date": "2026-12-27",
+  "file": "FTZ_KONVERSI_PRO_update.zip",
+  "size": 9716296,
+  "sha256": "f73d5821bcdb12926eaab4b5d00e3bb47c775ce3f44643eb999efb476b6c131f",
+  "notes": [
+    "Huruf Inter, tampilan lebih kecil dan padat",
+    "Tombol dan angka ringkasan satu baris, tabel lebih luas",
+    "Riwayat versi di Pengaturan"
+  ]
+}

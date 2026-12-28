@@ -1,13 +1,14 @@
 {
   "app": "FTZ KONVERSI PRO",
-  "version": "1.2.0",
-  "date": "2026-12-27",
+  "version": "1.3.0",
+  "date": "2026-12-28",
   "file": "FTZ_KONVERSI_PRO_update.zip",
-  "size": 9716296,
-  "sha256": "f73d5821bcdb12926eaab4b5d00e3bb47c775ce3f44643eb999efb476b6c131f",
+  "size": 9753134,
+  "sha256": "4873e59314d34667d85e8af96daf225435782ffc3592a30964bd440a6ab64774",
   "notes": [
-    "Huruf Inter, tampilan lebih kecil dan padat",
-    "Tombol dan angka ringkasan satu baris, tabel lebih luas",
-    "Riwayat versi di Pengaturan"
+    "Tabel Acuan: HS baku dan satuan, berat material, PIB terpakai, nomor invoice",
+    "Kapal lokal / luar negeri dan Draft Invoice untuk persetujuan",
+    "Satuan mengikuti HS, kolom HS lebih lebar, nama barang panjang turun baris",
+    "Perbaikan jumlah dan harga tertukar pada format DATA baru"
   ]
 }

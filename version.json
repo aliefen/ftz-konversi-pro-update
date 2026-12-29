@@ -1,12 +1,14 @@
 {
   "app": "FTZ KONVERSI PRO",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "date": "2026-12-29",
   "file": "FTZ_KONVERSI_PRO_update.zip",
-  "size": 9788845,
-  "sha256": "01726d18ddda7eff9e17f89d7e6fd086350783cbc7414d18318ec7ac07ab3376",
+  "size": 9802664,
+  "sha256": "13b9426af52f966ba87cec4b17a8ae5feb194b25d80df5b30e274b1e3c4b61ed",
   "notes": [
-    "Sinkronisasi antar komputer lewat folder bersama (jaringan kantor, Google Drive, OneDrive)",
-    "Atur di Pengaturan, Sinkronisasi"
+    "Langkah Draft Invoice: revisi dan persetujuan terhubung ke Final Invoice dan Packing List",
+    "Barang dobel dan PL No. kosong diperbaiki otomatis",
+    "Shipper dan Consignee di atas alamat, urutan material, ringkasan pajak disembunyikan",
+    "Menu Dokumen Resmi: Permit No. menjadi tautan ke dokumen akhir"
   ]
 }

@@ -1,13 +1,12 @@
 {
   "app": "FTZ KONVERSI PRO",
-  "version": "1.3.1",
-  "date": "2026-12-28",
+  "version": "1.4.0",
+  "date": "2026-12-29",
   "file": "FTZ_KONVERSI_PRO_update.zip",
-  "size": 9752951,
-  "sha256": "a81b7fbe0f58239e9bd35a5e8057cfd9c13c1dc277be4fa56283826b2c0bed0e",
+  "size": 9788845,
+  "sha256": "01726d18ddda7eff9e17f89d7e6fd086350783cbc7414d18318ec7ac07ab3376",
   "notes": [
-    "Quantity yang tertukar dengan harga satuan diperbaiki otomatis saat pekerjaan lama dibuka",
-    "Quantity Invoice dan Packing List sesuai data (Pcs) atau Konversi Draft (Kg)",
-    "Unggah ulang berkas bisa mengganti data lama"
+    "Sinkronisasi antar komputer lewat folder bersama (jaringan kantor, Google Drive, OneDrive)",
+    "Atur di Pengaturan, Sinkronisasi"
   ]
 }

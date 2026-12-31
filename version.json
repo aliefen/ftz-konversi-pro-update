@@ -1,14 +1,13 @@
 {
   "app": "FTZ KONVERSI PRO",
-  "version": "1.5.0",
-  "date": "2026-12-29",
+  "version": "1.6.0",
+  "date": "2026-12-31",
   "file": "FTZ_KONVERSI_PRO_update.zip",
-  "size": 9802664,
-  "sha256": "13b9426af52f966ba87cec4b17a8ae5feb194b25d80df5b30e274b1e3c4b61ed",
+  "size": 22935909,
+  "sha256": "558ced3a94d995318444cd430c983ff86b51e32b0e0cf8ce890ebfea651cd657",
   "notes": [
-    "Langkah Draft Invoice: revisi dan persetujuan terhubung ke Final Invoice dan Packing List",
-    "Barang dobel dan PL No. kosong diperbaiki otomatis",
-    "Shipper dan Consignee di atas alamat, urutan material, ringkasan pajak disembunyikan",
-    "Menu Dokumen Resmi: Permit No. menjadi tautan ke dokumen akhir"
+    "Menu dua bahasa: Indonesia dan English (dokumen tetap seperti semula)",
+    "Pembaca scan baru untuk PDF dan foto yang kurang jelas",
+    "HS Code mengikuti tabel HS Anda; barang di luar tabel diberi tombol INSW"
   ]
 }

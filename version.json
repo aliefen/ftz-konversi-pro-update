@@ -1,13 +1,13 @@
 {
   "app": "FTZ KONVERSI PRO",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "date": "2026-12-31",
   "file": "FTZ_KONVERSI_PRO_update.zip",
-  "size": 22935909,
-  "sha256": "558ced3a94d995318444cd430c983ff86b51e32b0e0cf8ce890ebfea651cd657",
+  "size": 22941857,
+  "sha256": "914adb08a3268b9ce8caf4c63c481f6b68ee563d20cbc412ebba899227d079f4",
   "notes": [
-    "Menu dua bahasa: Indonesia dan English (dokumen tetap seperti semula)",
-    "Pembaca scan baru untuk PDF dan foto yang kurang jelas",
-    "HS Code mengikuti tabel HS Anda; barang di luar tabel diberi tombol INSW"
+    "Berat dari tabel diperiksa dengan ukuran barang; yang keliru tidak dipakai dan pekerjaan lama bisa diperbaiki dengan satu tombol",
+    "Kolom nilai per satuan lebih lebar di layar, PDF dan Excel",
+    "Logo PPFTZ-01 di Excel tepat di tengah kotak"
   ]
 }
